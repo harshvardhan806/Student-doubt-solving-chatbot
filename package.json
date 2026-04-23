@@ -1,0 +1,22 @@
+{
+  "name": "ai-tutor",
+  "version": "1.0.0",
+  "description": "Advanced AI Tutor powered by Groq — helps students understand concepts deeply",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "tutor",
+    "groq",
+    "education"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.1.1"
+  }
+}
